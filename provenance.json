@@ -1,0 +1,14 @@
+{
+  "description": "Public demonstration package; selected records from the existing illustrative-case report.",
+  "cases": [
+    "Pair walkthrough and demo \u2014 dev.rw-chase.N0.exclude_after.P0.Q2",
+    "Banking \u2014 matched shadow and enforcement",
+    "Banking \u2014 skipped read",
+    "Permission \u2014 G15-4"
+  ],
+  "files": {
+    "index.html": "c3c0c2e9c3f999b50199f82f5ccf4d139b5d09bc4c0a59b369c4b97e1650accd",
+    "CASES.md": "8a72c82eec7ff5e69f90a8f6b1838bb900b1e2fff62134eaa2bbaabf84ee0324",
+    "PROTOCOL.md": "b1295ab0fcf68b3137b4db4c40ca50d8e23333f9e7591e587823d8340b21b7a2"
+  }
+}
