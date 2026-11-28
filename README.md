@@ -10,6 +10,4 @@ This is a recorded experiment replay, not live inference or a banking service. C
 
 The experimental record is available within each case and in `CASES.md`. `PROTOCOL.md` preserves the original selection protocol, which also describes cases outside this four-case demonstration. `provenance.json` contains package hashes and selected case identifiers. Local paths, private archive references and full datasets are excluded.
 
-## Hosting
 
-For GitHub Pages, select **Deploy from a branch**, branch **main**, folder **/(root)** in repository Settings → Pages.
